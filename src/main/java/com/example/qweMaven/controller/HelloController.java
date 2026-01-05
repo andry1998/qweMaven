@@ -20,4 +20,5 @@ public class HelloController {
     public String health() {
         return "Status: UP";
     }
+
 }
